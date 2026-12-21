@@ -1,0 +1,5 @@
+build/
+*.exe
+.vs/
+imgui.ini
+*:Zone.Identifier
